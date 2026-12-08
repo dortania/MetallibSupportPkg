@@ -1,5 +1,13 @@
 [
     {
+        "build": "24H326",
+        "version": "15.8.4",
+        "date": "2026-12-07",
+        "name": "MetallibSupportPkg 15.8.4 RC 3 build 24H326",
+        "seen": "2026-12-08",
+        "url": "https://github.com/dortania/MetallibSupportPkg/releases/download/15.8.4-24H326/MetallibSupportPkg-15.8.4-24H326.pkg"
+    },
+    {
         "build": "24H322",
         "version": "15.8.4",
         "date": "2026-11-30",

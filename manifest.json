@@ -1,5 +1,13 @@
 [
     {
+        "build": "24H5411b",
+        "version": "15.8.5",
+        "date": "2026-12-15",
+        "name": "MetallibSupportPkg 15.8.5 beta build 24H5411b",
+        "seen": "2026-12-16",
+        "url": "https://github.com/dortania/MetallibSupportPkg/releases/download/15.8.5-24H5411b/MetallibSupportPkg-15.8.5-24H5411b.pkg"
+    },
+    {
         "build": "24H326",
         "version": "15.8.4",
         "date": "2026-12-07",
